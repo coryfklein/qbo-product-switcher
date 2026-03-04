@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <h1>QBO Shortcuts</h1>
+
+    <div class="add-section">
+      <button id="addCurrentPage" class="btn btn-primary">+ Add current page</button>
+      <div class="manual-add">
+        <input id="nameInput" type="text" placeholder="Name" class="input">
+        <input id="pathInput" type="text" placeholder="/app/..." class="input input-path">
+        <button id="addBtn" class="btn btn-secondary">Add</button>
+      </div>
+    </div>
+
+    <div id="shortcutsList" class="shortcuts-list"></div>
+    <div id="emptyState" class="empty-state">No shortcuts yet. Add one above.</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

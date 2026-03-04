@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #393a3d;
+}
+
+.popup {
+  padding: 16px;
+}
+
+h1 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Add section */
+
+.add-section {
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e3e5e8;
+}
+
+.btn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  font-family: inherit;
+}
+
+.btn-primary {
+  display: block;
+  width: 100%;
+  background-color: #2ca01c;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #248a16;
+}
+
+.btn-secondary {
+  background-color: #e3e5e8;
+  color: #393a3d;
+  flex-shrink: 0;
+}
+
+.btn-secondary:hover {
+  background-color: #d0d3d8;
+}
+
+.manual-add {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  align-items: center;
+}
+
+.input {
+  padding: 6px 8px;
+  border: 1px solid #d0d3d8;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  min-width: 0;
+}
+
+.input:focus {
+  border-color: #2ca01c;
+  box-shadow: 0 0 0 2px rgba(44, 160, 28, 0.15);
+}
+
+#nameInput {
+  width: 100px;
+}
+
+.input-path {
+  flex: 1;
+}
+
+/* Shortcuts list */
+
+.shortcuts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.shortcut-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 4px;
+  transition: background-color 0.1s;
+}
+
+.shortcut-row:hover {
+  background-color: #f4f5f8;
+}
+
+.shortcut-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+
+.shortcut-name {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shortcut-path {
+  font-size: 11px;
+  color: #6b7075;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shortcut-actions {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+  margin-left: 8px;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+.shortcut-row:hover .shortcut-actions {
+  opacity: 1;
+}
+
+.btn-icon {
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7075;
+  transition: background-color 0.1s, color 0.1s;
+}
+
+.btn-icon:hover {
+  background-color: #e3e5e8;
+  color: #393a3d;
+}
+
+.btn-icon--delete:hover {
+  background-color: #fde8e8;
+  color: #d32f2f;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9a9fa5;
+  padding: 16px 12px;
+}
+
+/* Status flash on the add-current-page button */
+.btn-primary.flash {
+  background-color: #e8a317;
+}

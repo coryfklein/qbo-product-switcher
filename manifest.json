@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "QBO Helper",
+  "version": "1.1.0",
+  "description": "Productivity tools for QuickBooks Online: fast company switching, custom nav shortcuts, and more.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.qbo.intuit.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

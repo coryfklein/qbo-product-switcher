@@ -1,0 +1,191 @@
+/* QBO Product Switcher - matches QBO's native header style */
+
+.qbo-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.qbo-switcher-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.qbo-switcher-trigger:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.qbo-switcher--open .qbo-switcher-trigger {
+  background-color: rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+.qbo-switcher-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #393a3d !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+
+.qbo-switcher-arrow {
+  font-size: 8px;
+  color: rgba(0, 0, 0, 0.45) !important;
+  transition: transform 0.15s;
+}
+
+.qbo-switcher--open .qbo-switcher-arrow {
+  transform: rotate(180deg);
+}
+
+/* Tags */
+.qbo-switcher-tag {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.qbo-switcher-tag--sandbox {
+  background-color: #e8a317;
+  color: #fff;
+}
+
+.qbo-switcher-tag--production {
+  background-color: #2ca01c;
+  color: #fff;
+}
+
+/* Dropdown */
+.qbo-switcher-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 280px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2), 0 1px 4px rgba(0, 0, 0, 0.1);
+  z-index: 100000;
+  padding: 4px 0;
+  overflow: hidden;
+}
+
+.qbo-switcher--open .qbo-switcher-dropdown {
+  display: block;
+}
+
+.qbo-switcher-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #393a3d;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+.qbo-switcher-option:hover {
+  background-color: #f4f5f8;
+}
+
+.qbo-switcher-option--active {
+  background-color: #f0f7ff;
+}
+
+.qbo-switcher-option--active:hover {
+  background-color: #e6f0fb;
+}
+
+.qbo-switcher-option-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qbo-switcher-check {
+  color: #2ca01c;
+  font-weight: bold;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* ── Shortcuts in left nav ── */
+
+/* Override QBO's height:inherit on pinned section so it doesn't fill all remaining space */
+.fusion-leftrail-pinned-apps {
+  height: auto !important;
+}
+
+.qbo-ext-shortcuts {
+  padding: 0 !important;
+  margin: 0 3px !important;
+}
+
+.qbo-ext-shortcuts-label {
+  display: block;
+  padding: 4px 0;
+  text-align: center;
+}
+
+.qbo-ext-shortcut-item {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  width: 68px !important;
+  height: 52px !important;
+  margin: 0 auto !important;
+  text-decoration: none !important;
+  color: #21262a !important;
+  cursor: pointer !important;
+  border-radius: 6px !important;
+  transition: background-color 0.1s !important;
+}
+
+.qbo-ext-shortcut-item:hover {
+  background-color: rgba(0, 0, 0, 0.06) !important;
+}
+
+.qbo-ext-shortcut-icon {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 6px !important;
+  background-color: #5c6ac4 !important;
+  color: #fff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  flex-shrink: 0 !important;
+}
+
+.qbo-ext-shortcut-label {
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+  max-width: 62px !important;
+  text-align: center !important;
+}
